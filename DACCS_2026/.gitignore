@@ -1,0 +1,10 @@
+# Tout ce qui est généré par make
+build/
+dist/
+*.o
+*.class
+# Fichiers parasites
+.Rhistory
+*.bak
+.vscode/
+.idea/
